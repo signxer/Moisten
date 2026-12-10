@@ -1,1 +1,1 @@
-{"tag":"v2.4.29","assets":[{"name":"Windows","file":"Moisten-2.4.29-Windows.exe","size":97986661},{"name":"macOS","file":"Moisten-2.4.29-macOS.pkg","size":81658676}],"notes":"- release: v2.4.29 \u4e0b\u8f7d\u5b89\u88c5\u5305\u52a0 curl \u515c\u5e95 + \u4fee\u590d\u767b\u5f55\u65e5\u5fd7\u91cd\u590d"}
+{"tag":"v2.4.30","assets":[{"name":"Windows","file":"Moisten-2.4.30-Windows.exe","size":97825215},{"name":"macOS","file":"Moisten-2.4.30-macOS.pkg","size":82292926}],"notes":"- release: v2.4.30 macOS \u6539\u7528 onedir \u6253\u5305\uff0c\u4fee\u590d\u542f\u52a8\u6162"}
