@@ -135,3 +135,11 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:374px){.download i{display:none}.switch button{padding:6px 8px}nav a:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+#shot-note{font-size:14px;color:var(--copy);text-align:center;line-height:1.65;margin:18px auto 0}
+@media(max-width:470px){
+  #preview .row{align-items:flex-start;flex-direction:column;gap:14px}
+  .switch{width:100%}
+  .switch button{flex:1;white-space:nowrap;padding:9px 3px}
+  #shot-note{text-align:left;font-size:13px;margin-top:13px}
+}

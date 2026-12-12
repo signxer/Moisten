@@ -3,7 +3,7 @@ const root = document.documentElement
 const preview = document.querySelector('dialog')
 const reduce = matchMedia('(prefers-reduced-motion: reduce)')
 const base = 'https://github.com/signxer/Moisten/releases/'
-let platform = 'native-logs'
+let platform = 'qt'
 let dark = true
 try { dark = localStorage.getItem('appearance') !== 'light' } catch {}
 
@@ -11,7 +11,13 @@ function showPreview(animate = true) {
   const image = $('shot')
   const mode = dark ? 'dark' : 'light'
   image.src = 'assets/' + platform + '-' + mode + '.png'
-  image.alt = (platform === 'qt' ? 'Windows 版' : 'macOS 原生版') + (dark ? '深色' : '浅色') + '工作台'
+  const [title, hint] = {
+    qt: ['Windows 工作台', '点击左上角菜单可收起侧栏，左下角显示登录用户名。'],
+    'native-logs': ['macOS 原生工作台', '按 ⌥⌘L 展开日志，搜索或筛选当前任务的记录。图为此前版本的工作台。'],
+    goals: ['Windows 学习目标', '收起侧栏仍能切换页面。Windows 和 Mac 都可在自动学习中选择停止依据。']
+  }[platform]
+  image.alt = title + (dark ? ' · 深色' : ' · 浅色')
+  $('shot-note').textContent = hint
   if (animate && !reduce.matches) image.animate([{opacity:.55,transform:'scale(.992)'},{opacity:1,transform:'scale(1)'}], {duration:290,easing:'ease-out'})
 }
 function applyTheme() {
@@ -36,6 +42,7 @@ document.querySelectorAll('[data-system]').forEach(button => {
   }
 })
 $('enlarge').onclick = () => {
+  preview.querySelector('img').alt = $('shot').alt
   preview.querySelector('img').src = $('shot').src
   preview.showModal()
 }
