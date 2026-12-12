@@ -11,7 +11,7 @@ function showPreview(animate = true) {
   const image = $('shot')
   const mode = dark ? 'dark' : 'light'
   image.src = 'assets/' + platform + '-' + mode + '.png'
-  image.alt = (platform === 'qt' ? 'Windows 版 Qt' : 'macOS 原生版') + (dark ? '深色' : '浅色') + '工作台'
+  image.alt = (platform === 'qt' ? 'Windows 版' : 'macOS 原生版') + (dark ? '深色' : '浅色') + '工作台'
   if (animate && !reduce.matches) image.animate([{opacity:.55,transform:'scale(.992)'},{opacity:1,transform:'scale(1)'}], {duration:290,easing:'ease-out'})
 }
 function applyTheme() {
@@ -19,6 +19,7 @@ function applyTheme() {
   $('theme').setAttribute('aria-label', dark ? '切换浅色外观' : '切换深色外观')
   $('theme').querySelector('use').setAttribute('href',dark ? '#sun' : '#moon')
   document.querySelector('[name=theme-color]').content = dark ? '#071323' : '#f5faff'
+  document.querySelector('.logo img').src = dark ? 'icon-dark.png' : 'icon.png'
   showPreview(false)
   Flux.mount($('pages'),dark)
 }
@@ -43,9 +44,7 @@ $('pages').onclick = () => Flux.pulse()
 
 const packages = [
   ['native-macOS-dmg','macOS 原生版','native-macOS.dmg','mac','macOS 26+ · Apple 芯片'],
-  ['Windows','Windows 10 / 11','Windows.exe','win','64 位'],
-  ['macOS-dmg','macOS 兼容版','macOS.dmg',null,'Qt · Apple 芯片'],
-  ['macOS','macOS 安装器','macOS.pkg',null,'Qt · Apple 芯片']
+  ['Windows-zip','Windows 10 / 11','Windows.zip','win','64 位']
 ]
 async function load() {
   const res = await fetch('releases.json',{cache:'no-cache'})
@@ -61,7 +60,7 @@ async function load() {
     const meta = suffix.split('.').pop().toUpperCase() + ' · ' + (asset.size / 1048576).toFixed(1) + ' MiB'
     if (button) {
       $(button).href = direct
-      $(button).querySelector('small').textContent = (button === 'mac' ? 'macOS 26+ · Apple 芯片' : '64 位 · ' + meta.split(' · ')[1])
+      $(button).querySelector('small').textContent = (button === 'mac' ? 'macOS 26+ · Apple 芯片' : 'ZIP · ' + meta.split(' · ')[1])
     }
     const row = document.createElement('div')
     row.className = 'file'

@@ -26,9 +26,6 @@ header,.row{justify-content:space-between}
 header{height:84px;position:relative;z-index:1}
 .logo{font-size:21px;font-weight:750;gap:9px;letter-spacing:.06em}
 .logo span{position:relative;display:grid;place-items:center;margin-left:-4px}
-[data-theme=dark] .logo span:before{content:"";position:absolute;inset:8%;background:linear-gradient(140deg,#214768,#081528);box-shadow:inset 0 0 0 1px #88ceff40;border-radius:26%}
-[data-theme=dark] .logo img{clip-path:url(#book)}
-.logo span:after{content:"";position:absolute;top:24%;right:28%;width:2px;height:2px;background:#14c3c6;box-shadow:4px -3px #489eff,4px 2px #1ad8d0}
 nav,footer{font-size:14px;color:var(--copy);gap:32px;font-weight:520}
 nav a:hover,footer a:hover,.more a:hover,#files a:hover,summary:hover{color:var(--accent)}
 nav svg{height:14px;width:14px}

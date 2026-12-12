@@ -14,9 +14,6 @@
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-  <clipPath id="book" clipPathUnits="objectBoundingBox">
-    <path transform="scale(.0009765625)" d="M275 349Q275 314 313 313C396 317 484 354 526 413C568 351 663 313 729 309Q747 308 747 328V592Q747 641 696 647C602 657 550 681 523 713C504 664 421 641 327 633Q275 629 275 583Z"/>
-  </clipPath>
   <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
   <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
@@ -42,10 +39,10 @@
         <i class="apple"></i><span>下载 macOS 版<small>Apple 芯片 · DMG</small></span><svg><use href="#down"/></svg>
       </a>
       <a id="win" class="download" href="https://github.com/signxer/Moisten/releases/latest">
-        <i class="win"></i><span>下载 Windows 版<small>64 位 · EXE</small></span><svg><use href="#down"/></svg>
+        <i class="win"></i><span>下载 Windows 版<small>64 位 · ZIP</small></span><svg><use href="#down"/></svg>
       </a>
     </div>
-    <div class="more"><a href="#files">兼容版与镜像下载 <span>↓</span></a></div>
+    <div class="more"><a href="#files">镜像下载与校验 <span>↓</span></a></div>
   </div>
 </section>
 <section class="wrap showcase" id="preview">
@@ -67,8 +64,8 @@
   <div><h2>安装指南</h2><p>安装包已包含运行环境。首次使用内置浏览器时，需要联网下载 Chromium。</p></div>
   <div class="steps">
     <details open><summary>在 Mac 上安装</summary>
-      <p>原生版需要 macOS 26 或更高版本和 Apple 芯片。系统版本较早的 Apple 芯片 Mac 可以尝试下方的 Qt 兼容版。</p>
-      <p>旧版 SwiftUI 用户请退出应用，手动安装文件名含 native 的 DMG。从 v2.5.0 起，原生版和 Qt 版分别更新。</p>
+      <p>仅提供 SwiftUI 原生版，支持 Apple 芯片和 macOS 26 或更高版本。</p>
+      <p>从 Qt 版或 2.4.41 及更早的原生版升级时，请先退出旧版，再手动安装 DMG。</p>
       <p>打开 DMG，把 Moisten 拖到右侧的「应用程序」文件夹。复制完成后推出安装盘，从「应用程序」启动。</p>
       <div class="installation" aria-hidden="true">
         <img src="assets/install.png" loading="lazy" width="1360" height="824" alt="">
@@ -83,7 +80,7 @@
       </div>
       <p>应用采用临时签名，尚未通过 Apple 公证，系统可能提示无法验证开发者。</p>
     </details>
-    <details><summary>在 Windows 上安装</summary><p>下载适用于 Windows 10 或 11 的 64 位 EXE，保存到固定目录，双击启动。无需另装 Python。</p></details>
+    <details><summary>在 Windows 上安装</summary><p>下载适用于 Windows 10 或 11 的 64 位 ZIP，完整解压一次。打开 Moisten 文件夹，双击 Moisten.exe。请保留同级的 _internal 文件夹。</p><p>旧单文件版用户本次请手动下载。以后直接打开解压后的程序，无需重复解压。</p></details>
     <details><summary>如何核对下载文件？</summary><p>从 GitHub 发布页获取 SHA256SUMS.txt，核对文件名和 SHA-256。使用第三方镜像时也请核对原始校验值。</p></details>
   </div>
 </section>
