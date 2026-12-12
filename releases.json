@@ -1,24 +1,24 @@
 {
-  "tag": "v2.6.0",
+  "tag": "v2.6.1",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.6.0-Windows.zip",
-      "size": 99577692,
-      "sha256": "2563997feac119c8790bac17427472d57a98bf48dc0c72056206d2d14f422464"
+      "file": "Moisten-2.6.1-Windows.zip",
+      "size": 99578245,
+      "sha256": "2f60eec3c0701b775050086fdda31c870c5b4a4a7a5e82880286e02a43a2183b"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.6.0-native-macOS.dmg",
-      "size": 66856862,
-      "sha256": "102177ed089745050c4d1fa23310fc35864bbf2e0b7342dee22957495a8faa24"
+      "file": "Moisten-2.6.1-native-macOS.dmg",
+      "size": 66872206,
+      "sha256": "df77dd2a15cf476febc25b632d67dcea6e8e1764454939c74e0199a200d17261"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.6.0-native-macOS.zip",
-      "size": 59211840,
-      "sha256": "1c38faa2157dd8366770d633573969f795fbfe06ed51ea11d8ebf0386b4947bf"
+      "file": "Moisten-2.6.1-native-macOS.zip",
+      "size": 59228583,
+      "sha256": "0f0ffa296c7d64c8844be147874a5655d231a5ccf1735d0b7f8753f57c04ebaf"
     }
   ],
-  "notes": "- Windows 改用目录版。首次升级请下载 Windows.zip，完整解压一次，打开 Moisten 文件夹中的 Moisten.exe。请保留同级 _internal 文件夹。以后启动无需重复解压。\n- Windows 工作台跟进 Mac 设计，加入双学时环、学习趋势、课程进度和可展开日志。侧栏可快速切换明暗外观。\n- 重新绘制明暗两款应用图标，用叠页、折面和逐渐散开的点阵表现翻页。\n- macOS 仅发布 SwiftUI 原生版，适用于 Apple 芯片和 macOS 26 及以上。原 Qt 版或旧版更新失败时，请退出后用 native-macOS.dmg 拖入「应用程序」替换旧版。\n- Mac 自动更新从多个官方来源检查版本，验证文件大小、SHA-256、签名和应用身份，再原子替换。重启调度失败时还原旧版。"
+  "notes": "- Mac 更新器改用分段下载。在慢速网络下切换至系统 curl，单个分段超时后独立重试。逐段检查字节范围，完成后再验证整个 ZIP 的 SHA-256、签名和版本。\n- Windows 概览分别展示两项学时目标和缺口，课程切换同步百分比与预计用时。优化趋势图、进度条与深浅色界面。\n- Windows 用户请完整解压 Windows.zip，再打开 Moisten 文件夹中的 Moisten.exe，保留同级 _internal 文件夹。旧单文件版需手动下载一次。\n- macOS 仅提供 Apple 芯片的 SwiftUI 版，需要 macOS 26 或更高版本。旧 Qt 版、2.4.41 及更早的原生版或更新遇到超时的用户，请退出旧版后用 DMG 手动替换。"
 }
