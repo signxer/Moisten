@@ -1,1 +1,42 @@
-{"tag": "v2.4.41", "assets": [{"name": "Windows", "file": "Moisten-2.4.41-Windows.exe", "size": 97837368}, {"name": "macOS", "file": "Moisten-2.4.41-macOS.pkg", "size": 82295687}, {"name": "macOS-dmg", "file": "Moisten-2.4.41-macOS.dmg", "size": 84006392}, {"name": "macOS-zip", "file": "Moisten-2.4.41-macOS.zip", "size": 82394604}], "notes": "- release: v2.4.41 修复 DMG 背景错位：窗口尺寸对齐背景图\n- design(native): 复用 Python 版美术资源 + 全量液态玻璃\n- design(native): 逐细节对齐参考图（方案 D）"}
+{
+  "tag": "v2.5.0",
+  "assets": [
+    {
+      "name": "Windows",
+      "file": "Moisten-2.5.0-Windows.exe",
+      "size": 98003297,
+      "sha256": "773ebd1bd0f4613a33c03b11aa9fe2051d033df06f658d6e75769d4b80534bbd"
+    },
+    {
+      "name": "native-macOS-dmg",
+      "file": "Moisten-2.5.0-native-macOS.dmg",
+      "size": 58352686,
+      "sha256": "10ab6acfb89a828454cab277ecf20b63bb8c2135281d1298c37b9b1c9885f698"
+    },
+    {
+      "name": "native-macOS-zip",
+      "file": "Moisten-2.5.0-native-macOS.zip",
+      "size": 56474804,
+      "sha256": "6c56d1b7d8015fcdccf0c19b1f760f98af06ca4b2f747172b760c678ac03f1e2"
+    },
+    {
+      "name": "macOS",
+      "file": "Moisten-2.5.0-macOS.pkg",
+      "size": 87009325,
+      "sha256": "b07409aba7a990eacc6ef718efce183a10a0d8f2f81a8a7993efc52b647ea1bd"
+    },
+    {
+      "name": "macOS-dmg",
+      "file": "Moisten-2.5.0-macOS.dmg",
+      "size": 96774411,
+      "sha256": "62fd37657f8176c454e57959dbe0822c1c9fe3f26c17fcbf938ed6ab60922e1a"
+    },
+    {
+      "name": "macOS-zip",
+      "file": "Moisten-2.5.0-macOS.zip",
+      "size": 87119148,
+      "sha256": "5c69607752532a1e1d7cb43fb2bb722c8c0e7cd3a74b19772ecfe26c5ff79842"
+    }
+  ],
+  "notes": "- macOS 26 及以上的 Apple 芯片设备可使用原生 SwiftUI 版，支持浅色和深色外观、玻璃控件与粒子书页。\n- Windows 工作台同步了粒子动效和底部日志。点击课程可切换进度，日志支持搜索、分级筛选和复制。\n- 重新设计 macOS 拖拽安装窗口，适配普通屏和 Retina。原生版与 Qt 兼容版分别更新。\n- 统一学习流程与断点恢复，修复多线程课程和进度不一致的问题。"
+}
