@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.2",
+  "tag": "v2.7.3",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.2-Windows.zip",
-      "size": 99582927,
-      "sha256": "7ed7c45071c1811eaf12ecef76a06b0f6c668f9f41838a856adb858e4e674554"
+      "file": "Moisten-2.7.3-Windows.zip",
+      "size": 99581214,
+      "sha256": "ab58024e932c3294876ccc83548ae3fbb2c6dd821893bb6e5fd336bc69f7131d"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.2-native-macOS.dmg",
-      "size": 66911294,
-      "sha256": "1083b7272e9e3380dee32008a7f44a00b73f23bdc8a294d4f7032a61fd16b91a"
+      "file": "Moisten-2.7.3-native-macOS.dmg",
+      "size": 66945699,
+      "sha256": "f209079c43fb9fed5e45d0b4414fe2f3f44ad26c35a220a8179528da29b925eb"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.2-native-macOS.zip",
-      "size": 59257881,
-      "sha256": "c1ac1ae7898e3f31c70aaae80937472dc2feb2c06352bf335dc33d76e21bbdba"
+      "file": "Moisten-2.7.3-native-macOS.zip",
+      "size": 59274451,
+      "sha256": "8a54dc41dfef2995673730db9e355fef5cf5e111f82a52f3dcccdc088a4c37f6"
     }
   ],
-  "notes": "- 修复 macOS 展开侧边栏时菜单点击无响应的问题。“外观与更新”等六个菜单的图标、文字、空白和更新提示都可点击，收起再展开也可直接切页。\n- 修复 macOS 引擎启动完成后可能切走用户刚打开的设置页的问题。\n- 下载页的 macOS 和 Windows 按钮默认使用镜像，点击版本号仍可前往 GitHub 直接下载。"
+  "notes": "- macOS 和 Windows 自动更新优先通过镜像下载。镜像无法连接、文件不完整或校验失败时自动切换到 GitHub 直连，进度区显示当前来源。\n- 两端继续从官方发布信息获取文件大小和 SHA-256，校验通过后才安装。macOS 镜像走整包下载，直连保留分段重试。\n- macOS 收起侧边栏后，展开按钮、六个导航图标和明暗切换均采用交互式液态玻璃，当前页带有青色高亮。"
 }
