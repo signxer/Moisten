@@ -1,42 +1,24 @@
 {
-  "tag": "v2.5.0",
+  "tag": "v2.6.0",
   "assets": [
     {
-      "name": "Windows",
-      "file": "Moisten-2.5.0-Windows.exe",
-      "size": 98003297,
-      "sha256": "773ebd1bd0f4613a33c03b11aa9fe2051d033df06f658d6e75769d4b80534bbd"
+      "name": "Windows-zip",
+      "file": "Moisten-2.6.0-Windows.zip",
+      "size": 99577692,
+      "sha256": "2563997feac119c8790bac17427472d57a98bf48dc0c72056206d2d14f422464"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.5.0-native-macOS.dmg",
-      "size": 58352686,
-      "sha256": "10ab6acfb89a828454cab277ecf20b63bb8c2135281d1298c37b9b1c9885f698"
+      "file": "Moisten-2.6.0-native-macOS.dmg",
+      "size": 66856862,
+      "sha256": "102177ed089745050c4d1fa23310fc35864bbf2e0b7342dee22957495a8faa24"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.5.0-native-macOS.zip",
-      "size": 56474804,
-      "sha256": "6c56d1b7d8015fcdccf0c19b1f760f98af06ca4b2f747172b760c678ac03f1e2"
-    },
-    {
-      "name": "macOS",
-      "file": "Moisten-2.5.0-macOS.pkg",
-      "size": 87009325,
-      "sha256": "b07409aba7a990eacc6ef718efce183a10a0d8f2f81a8a7993efc52b647ea1bd"
-    },
-    {
-      "name": "macOS-dmg",
-      "file": "Moisten-2.5.0-macOS.dmg",
-      "size": 96774411,
-      "sha256": "62fd37657f8176c454e57959dbe0822c1c9fe3f26c17fcbf938ed6ab60922e1a"
-    },
-    {
-      "name": "macOS-zip",
-      "file": "Moisten-2.5.0-macOS.zip",
-      "size": 87119148,
-      "sha256": "5c69607752532a1e1d7cb43fb2bb722c8c0e7cd3a74b19772ecfe26c5ff79842"
+      "file": "Moisten-2.6.0-native-macOS.zip",
+      "size": 59211840,
+      "sha256": "1c38faa2157dd8366770d633573969f795fbfe06ed51ea11d8ebf0386b4947bf"
     }
   ],
-  "notes": "- 旧版 SwiftUI 用户请退出应用，手动安装文件名含 native 的 DMG。从 v2.5.0 起，原生版和 Qt 版分别更新。\n- macOS 26 及以上的 Apple 芯片设备可使用原生 SwiftUI 版，支持浅色和深色外观、玻璃控件与粒子书页。\n- Windows 工作台同步了粒子动效和底部日志。点击课程可切换进度，日志支持搜索、分级筛选和复制。\n- 重新设计 macOS 拖拽安装窗口，适配普通屏和 Retina。原生版与 Qt 兼容版分别更新。\n- 统一学习流程与断点恢复，修复多线程课程和进度不一致的问题。"
+  "notes": "- Windows 改用目录版。首次升级请下载 Windows.zip，完整解压一次，打开 Moisten 文件夹中的 Moisten.exe。请保留同级 _internal 文件夹。以后启动无需重复解压。\n- Windows 工作台跟进 Mac 设计，加入双学时环、学习趋势、课程进度和可展开日志。侧栏可快速切换明暗外观。\n- 重新绘制明暗两款应用图标，用叠页、折面和逐渐散开的点阵表现翻页。\n- macOS 仅发布 SwiftUI 原生版，适用于 Apple 芯片和 macOS 26 及以上。原 Qt 版或旧版更新失败时，请退出后用 native-macOS.dmg 拖入「应用程序」替换旧版。\n- Mac 自动更新从多个官方来源检查版本，验证文件大小、SHA-256、签名和应用身份，再原子替换。重启调度失败时还原旧版。"
 }
