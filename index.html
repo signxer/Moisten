@@ -1,99 +1,47 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>润物 Moisten · 下载桌面学习工作台</title>
-<meta name="description" content="下载润物 Moisten，集中管理学习目标、课程进度与运行日志。支持 Windows 和 Apple 芯片 Mac。">
-<meta name="theme-color" content="#071323">
-<meta property="og:image" content="https://signxer.github.io/Moisten/assets/qt-dark.png">
-<link rel="icon" href="icon.png">
-<link rel="stylesheet" href="site.css">
-<script src="field.js" defer></script>
-<script src="site.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020510">
+  <title>润物 Moisten · 下载</title>
+  <link rel="icon" href="icon-dark.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="field.js"></script>
 </head>
 <body>
-<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
-  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
-  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></symbol>
-</svg>
-<header class="wrap">
-  <a class="logo" href="./"><span><img src="icon.png" width="46" height="46" alt=""></span>润物</a>
-  <nav aria-label="主导航">
-    <a href="#preview">工作台预览</a><a href="#guide">安装指南</a>
-    <a href="https://github.com/signxer/Moisten">GitHub <svg><use href="#external"/></svg></a>
-    <button id="theme" aria-label="切换浅色外观"><svg><use href="#sun"/></svg></button>
-  </nav>
-</header>
-<main>
-<section class="hero wrap" aria-label="下载 Moisten">
-  <div class="atmosphere" aria-hidden="true"><canvas id="pages"></canvas></div>
-  <div class="intro">
-    <a id="release" href="https://github.com/signxer/Moisten/releases/latest"><i></i><span>最新版本</span><b>更新说明</b><svg><use href="#external"/></svg></a>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header>
+    <div class="brand"><img width="38" height="38" src="icon-dark.png" alt="">润物</div>
+    <nav>
+      <button id="motion" hidden aria-label="暂停动效">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+          <path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/>
+          <path class="play" d="M6 3 21 12 6 21z"/>
+        </svg>
+      </button>
+      <a href="https://github.com/signxer/Moisten" aria-label="GitHub">
+        <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.7 7.7 0 0 1 4.01 0c1.53-1.04 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49l-.01 2.32c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/>
+        </svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <div id="book" aria-hidden="true"></div>
     <h1>Moisten</h1>
-    <p>把课程、学时和目标放在同一个工作台。<br>随时查看进度，从上次停下的地方继续。</p>
     <div class="downloads">
-      <a id="mac" class="download" href="https://github.com/signxer/Moisten/releases/latest">
-        <i class="apple"></i><span>下载 macOS 版<small>Apple 芯片 · DMG</small></span><svg><use href="#down"/></svg>
+      <a id="mac" aria-label="下载 macOS 版" href="https://github.com/signxer/Moisten/releases/latest">
+        <i></i>macOS
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
       </a>
-      <a id="win" class="download" href="https://github.com/signxer/Moisten/releases/latest">
-        <i class="win"></i><span>下载 Windows 版<small>64 位 · ZIP</small></span><svg><use href="#down"/></svg>
+      <a id="win" aria-label="下载 Windows 版" href="https://github.com/signxer/Moisten/releases/latest">
+        <i></i>Windows
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
       </a>
     </div>
-    <div class="more"><a href="#files">镜像下载与校验 <span>↓</span></a></div>
-  </div>
-</section>
-<section class="wrap showcase" id="preview">
-  <div class="row">
-    <h2>工作台预览</h2>
-    <div class="switch" role="group" aria-label="选择预览界面">
-      <button data-system="qt" aria-pressed="true">Windows</button>
-      <button data-system="native-logs" aria-pressed="false">macOS</button>
-      <button data-system="goals" aria-pressed="false">学习目标</button>
-    </div>
-  </div>
-  <button id="enlarge" aria-label="放大工作台截图"><img id="shot" src="assets/qt-dark.png" alt="Windows 深色工作台与底部运行日志" width="1160" height="780"></button>
-  <p id="shot-note" aria-live="polite">点击左上角菜单可收起侧栏，左下角显示登录用户名。</p>
-  <div class="features">
-    <article><strong>01</strong><h3>选择何时停止</h3><p>默认按平台学时停止。平台统计有延迟时，可改用内部计数，每完成一门课就计入该课学时。</p></article>
-    <article><strong>02</strong><h3>跟踪每门课的进度</h3><p>点击课程切换当前视图，查看完成百分比和剩余时间。重启后可从断点继续。</p></article>
-    <article><strong>03</strong><h3>快速定位异常</h3><p>展开底部日志，按关键词或消息级别筛选，复制需要排查的记录。</p></article>
-  </div>
-</section>
-<section class="wrap guide" id="guide">
-  <div><h2>安装指南</h2><p>安装包已包含运行环境。首次使用内置浏览器时，需要联网下载 Chromium。</p></div>
-  <div class="steps">
-    <details open><summary>在 Mac 上安装</summary>
-      <p>仅提供 SwiftUI 原生版，支持 Apple 芯片和 macOS 26 或更高版本。</p>
-      <p>从 Qt 版或 2.4.41 及更早的原生版升级时，请先退出旧版，再手动安装 DMG。</p>
-      <p>打开 DMG，把 Moisten 拖到右侧的「应用程序」文件夹。复制完成后推出安装盘，从「应用程序」启动。</p>
-      <div class="installation" aria-hidden="true">
-        <img src="assets/install.png" loading="lazy" width="1360" height="824" alt="">
-        <div class="from"><img loading="lazy" src="icon.png" alt="">Moisten</div>
-        <div class="to"><svg viewBox="0 0 100 100">
-          <defs><linearGradient id="folder" x2="0" y2="1"><stop stop-color="#87d7ff"/><stop offset="1" stop-color="#2996ed"/></linearGradient></defs>
-          <path fill="#1e87db" d="M5 22Q5 14 13 14H37L47 22H87Q95 22 95 30V78H5Z"/>
-          <rect x="8" y="27" width="84" height="48" rx="5" fill="#eeffff"/>
-          <rect y="30" x="3" width="94" height="57" rx="7" fill="url(#folder)"/>
-          <path d="m43 41 19 33M56 41 37 74M30 65H70" fill="none" stroke="#1365ae" stroke-width="6"/>
-        </svg>应用程序</div>
-      </div>
-      <p>应用采用临时签名，尚未通过 Apple 公证，系统可能提示无法验证开发者。</p>
-    </details>
-    <details><summary>在 Windows 上安装</summary><p>下载适用于 Windows 10 或 11 的 64 位 ZIP，完整解压一次。打开 Moisten 文件夹，双击 Moisten.exe。请保留同级的 _internal 文件夹。</p><p>旧单文件版用户本次请手动下载。以后直接打开解压后的程序，无需重复解压。</p></details>
-    <details><summary>平台学时延迟，怎样避免多学？</summary><p>Windows 打开「学习目标」，Mac 打开「学习设置」中的自动学习。把「达到目标时的停止依据」改为「程序内部计数」。</p><p>程序从本次起始学时累加，整门课程完成后记一次。缺少课程学时会联网核对。最后一门课或并行完成的课程仍可能超出目标，最终学时以平台为准。</p></details>
-    <details><summary>如何核对下载文件？</summary><p>从 GitHub 发布页获取 SHA256SUMS.txt，核对文件名和 SHA-256。使用第三方镜像时也请核对原始校验值。</p></details>
-  </div>
-</section>
-<section class="wrap" id="files">
-  <div class="row"><h2>下载选项</h2><a id="hashes" href="https://github.com/signxer/Moisten/releases/latest">SHA-256 <svg><use href="#external"/></svg></a></div>
-  <div id="list"><a href="https://github.com/signxer/Moisten/releases/latest">在 GitHub 查看全部安装包 ↗</a></div>
-  <p>主下载按钮使用 GitHub 直连。备用镜像由第三方 gh-proxy 提供。</p>
-</section>
-</main>
-<footer class="wrap"><span>润物 Moisten</span><a href="https://github.com/signxer/Moisten/releases">历史版本 <svg><use href="#external"/></svg></a><a href="#">回到顶部 ↑</a></footer>
-<dialog aria-label="工作台大图"><form method="dialog"><button aria-label="关闭大图">×</button></form><img alt="工作台截图"></dialog>
+    <a id="version" href="https://github.com/signxer/Moisten/releases/latest"></a>
+  </main>
 </body>
 </html>
