@@ -84,6 +84,14 @@ h1 {
   box-shadow: inset 0 -4px 23px rgb(var(--tint) / .12), 0 5px 32px rgb(var(--tint) / .09);
   transition: transform .25s, box-shadow .3s;
 }
+.downloads span { display: grid; gap: 3px; line-height: 1.05 }
+.downloads small {
+  color: #bdd8f8;
+  font-size: clamp(10px, 2.8vw, 12px);
+  font-weight: 450;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
 .downloads i {
   width: 1.26em;
   height: 1.26em;
