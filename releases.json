@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.6",
+  "tag": "v2.7.7",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.6-Windows.zip",
-      "size": 99582644,
-      "sha256": "cbda9bb8e070e0003508070611de1344ba26890cbd5797d011d97a0e8c42e971"
+      "file": "Moisten-2.7.7-Windows.zip",
+      "size": 99834803,
+      "sha256": "8c0704957176787c4f8a003871a562f961575d0c4527660533c99b8437bf60a1"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.6-native-macOS.dmg",
-      "size": 66995885,
-      "sha256": "41b766954bea2822478e3b2852d72b8c3b22e8a47ffbc212746394e3f2d29c8a"
+      "file": "Moisten-2.7.7-native-macOS.dmg",
+      "size": 66996857,
+      "sha256": "ee121840879400015b0f2a9d003d14a1ef40b200f0a1bf910be871da3a70f614"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.6-native-macOS.zip",
-      "size": 59335273,
-      "sha256": "04043faef364e1fb5385b2dbf761aabf5bff76dcd7e9c77a63665be2f93fc330"
+      "file": "Moisten-2.7.7-native-macOS.zip",
+      "size": 59335722,
+      "sha256": "66585a58318b635e5fbf3cb5bab99afeb4359ff517b7da797eb66d113e29d2fb"
     }
   ],
-  "notes": "- macOS 首页粒子随进度连续变形。钥匙表示登录，循环箭头表示同步，扫描点阵表示采集，书页表示学习，对勾表示完成。停止或异常时保留对应图案，减少动态效果时直接切换静态图案。\n- macOS 学习概览在学时卡片上方增加细线粒子进度条，显示登录、采集、学习和结束。等待确认、停止、异常和单独同步学时会显示对应状态。\n- macOS 侧栏选中高亮随点击移动，内容页按切换方向滑入。开启“减少动态效果”后改为淡入淡出。\n- macOS 启动时不再读取钥匙串。使用已存密码的账号在点击“开始学习”或“同步学时”后选择登录方式，授权一次后本次运行可复用。也可选择“本次手动登录”，无需授权，不改变原有设置。\n- 修复 macOS 启动系统 Chrome 时反复提示“已阻止 Moisten 修改 Mac 上的 App”的问题。只关闭润物启动的 Chrome 实例创建签名副本的行为，无需授予“App 管理”权限。\n- 修复手动指定 Chrome 可执行文件时无法启动的问题。系统 Chrome 启动失败后，内置 Chromium 使用独立的启动参数重试。"
+  "notes": "- 修复 Windows 侧栏选中菜单后页面不切换的问题。展开和折叠状态均可点击，学习入口会按当前模式打开学习目标或手动链接页。\n- Windows 首页新增发光粒子进度条、阶段图案和独立的“同步学时”按钮。切换页面时淡入滑动，开启“减少动效”后保留静态阶段提示。\n- Windows 已保存账号启动时先进入概览。点击“开始学习”或“同步学时”后可选择使用已存密码或本次手动登录。\n- macOS 和 Windows 的状态图案采用与书页一致的柔和边缘，外层粒子随时间轻微扩散。"
 }
