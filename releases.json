@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.10",
+  "tag": "v2.7.12",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.10-Windows.zip",
-      "size": 99834457,
-      "sha256": "b2ace0a5633c52bfebdf5fc1cf9dd0e82b7f7ceea16e30aa8919427ae3f9cf1c"
+      "file": "Moisten-2.7.12-Windows.zip",
+      "size": 99836084,
+      "sha256": "a3bb1b026d283e1ffe7e1e63270a69e55a8f77f136468780d31f31f5a800f78e"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.10-native-macOS.dmg",
-      "size": 67977432,
-      "sha256": "8b3afbfb09d653f8d52224edb0f7ab2d8785e0a99946907c0ea55c3adcc56bc0"
+      "file": "Moisten-2.7.12-native-macOS.dmg",
+      "size": 67978313,
+      "sha256": "d102a8723468f1f774880325df752bb8f7299669b4805cf65a54d6e8342b7ccd"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.10-native-macOS.zip",
-      "size": 60293697,
-      "sha256": "e2269ff5522f013bb9d53a8ff98051d5ba53c9e8549bfda9d46f5c4d00302444"
+      "file": "Moisten-2.7.12-native-macOS.zip",
+      "size": 60296254,
+      "sha256": "5c9e9cee637f0979c8d3c8d4257030740f538c5312a03b3e2579015d8324a801"
     }
   ],
-  "notes": "- macOS 的 Sparkle 更新窗口改用简体中文，检查、下载和安装提示均使用中文。\n- 修复 macOS 手动登录后，网页菜单文字可能出现在「账号与登录」标题并挤乱布局的问题。学习平台账号、登录方式和已存密码保持不变。\n- 从 2.7.9 升级时，当前版本的更新窗口仍可能显示英文。安装 2.7.10 并重启后生效。"
+  "notes": "- 修复 macOS 和 Windows 定时查询学时时可能反复读取旧页面的问题。网络计数模式会在任务正常结束时再同步一次。平台统计仍可能有延迟，内部计数模式保留本次估算值。\n- 学时读取失败时保留原有读数，修复窄屏下两个学时栏目可能误用同一数值的问题。\n- 课程进入 401、403 或登录页时停止反复刷新播放器。专题班遇到 401 时会从课程入口重试一次，仍受限则提示并跳过，不计为完成。"
 }
