@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.7",
+  "tag": "v2.7.8",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.7-Windows.zip",
-      "size": 99834803,
-      "sha256": "8c0704957176787c4f8a003871a562f961575d0c4527660533c99b8437bf60a1"
+      "file": "Moisten-2.7.8-Windows.zip",
+      "size": 99835093,
+      "sha256": "cc91b0c13a36ddfeb2ccde2b12e17ae8dd8b782998cf7572da86eb0dbe46562c"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.7-native-macOS.dmg",
-      "size": 66996857,
-      "sha256": "ee121840879400015b0f2a9d003d14a1ef40b200f0a1bf910be871da3a70f614"
+      "file": "Moisten-2.7.8-native-macOS.dmg",
+      "size": 67021076,
+      "sha256": "082c189491bea5265dc8df878236f791fbe67751fb0e9c0b7304188289c900ba"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.7-native-macOS.zip",
-      "size": 59335722,
-      "sha256": "66585a58318b635e5fbf3cb5bab99afeb4359ff517b7da797eb66d113e29d2fb"
+      "file": "Moisten-2.7.8-native-macOS.zip",
+      "size": 59347840,
+      "sha256": "8714d89be948bb8980737bf2172fe0c3b9795a8e56b20abad0ff64cd5ae0d943"
     }
   ],
-  "notes": "- 修复 Windows 侧栏选中菜单后页面不切换的问题。展开和折叠状态均可点击，学习入口会按当前模式打开学习目标或手动链接页。\n- Windows 首页新增发光粒子进度条、阶段图案和独立的“同步学时”按钮。切换页面时淡入滑动，开启“减少动效”后保留静态阶段提示。\n- Windows 已保存账号启动时先进入概览。点击“开始学习”或“同步学时”后可选择使用已存密码或本次手动登录。\n- macOS 和 Windows 的状态图案采用与书页一致的柔和边缘，外层粒子随时间轻微扩散。"
+  "notes": "- 修复 Windows 启动时闪现空白小窗口的问题。在「外观与更新」检查更新时，进度与结果会直接显示在当前页，新版本提示无需切回概览。\n- Windows 和 macOS 新增三步初次设置引导，按已保存的浏览器、账号和学习设置自动跳过已完成步骤。再次启动进入概览，等待用户开始。\n- Windows 将自动学习和手动链接合并到「学习设置」，保留两种模式的输入，支持仅保存或保存并开始。各设置页独立保存，避免相互覆盖。\n- Windows 设置页采用统一的粒子波纹、分组卡片和底部操作栏。支持 Ctrl + Enter 开始学习、Ctrl + R 同步学时、Ctrl + Alt + L 切换日志。"
 }
