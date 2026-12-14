@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.8",
+  "tag": "v2.7.9",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.8-Windows.zip",
-      "size": 99835093,
-      "sha256": "cc91b0c13a36ddfeb2ccde2b12e17ae8dd8b782998cf7572da86eb0dbe46562c"
+      "file": "Moisten-2.7.9-Windows.zip",
+      "size": 99835311,
+      "sha256": "9bde561249ce9e4a0c6c3ecb0512c376ac18a0a4ee49ade99d15ccdbbaca59a5"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.8-native-macOS.dmg",
-      "size": 67021076,
-      "sha256": "082c189491bea5265dc8df878236f791fbe67751fb0e9c0b7304188289c900ba"
+      "file": "Moisten-2.7.9-native-macOS.dmg",
+      "size": 67975701,
+      "sha256": "a89493c310b3b58dc6dccbbd40709e41da713bbff37b2c5bffbd8e340dbb7f93"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.8-native-macOS.zip",
-      "size": 59347840,
-      "sha256": "8714d89be948bb8980737bf2172fe0c3b9795a8e56b20abad0ff64cd5ae0d943"
+      "file": "Moisten-2.7.9-native-macOS.zip",
+      "size": 60291314,
+      "sha256": "4ce2a1d2374ab7a92db2dc585a9b7ef3c4bc7b8706e71e877b84b1ede71735ca"
     }
   ],
-  "notes": "- 修复 Windows 启动时闪现空白小窗口的问题。在「外观与更新」检查更新时，进度与结果会直接显示在当前页，新版本提示无需切回概览。\n- Windows 和 macOS 新增三步初次设置引导，按已保存的浏览器、账号和学习设置自动跳过已完成步骤。再次启动进入概览，等待用户开始。\n- Windows 将自动学习和手动链接合并到「学习设置」，保留两种模式的输入，支持仅保存或保存并开始。各设置页独立保存，避免相互覆盖。\n- Windows 设置页采用统一的粒子波纹、分组卡片和底部操作栏。支持 Ctrl + Enter 开始学习、Ctrl + R 同步学时、Ctrl + Alt + L 切换日志。"
+  "notes": "- macOS 版改用 Sparkle，自动检查可在「外观与更新」中关闭。更新列表和安装包均通过签名验证，安装并重启前会先停止学习。\n- 保留旧版 Mac 的升级入口。Windows 继续使用原有 ZIP 更新流程。"
 }
