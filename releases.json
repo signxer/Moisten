@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.12",
+  "tag": "v2.7.14",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.12-Windows.zip",
-      "size": 99836084,
-      "sha256": "a3bb1b026d283e1ffe7e1e63270a69e55a8f77f136468780d31f31f5a800f78e"
+      "file": "Moisten-2.7.14-Windows.zip",
+      "size": 99836735,
+      "sha256": "37cd90666caaafd889424877030de3c1025ca1138066e9384af05f9d5ae45c71"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.12-native-macOS.dmg",
-      "size": 67978313,
-      "sha256": "d102a8723468f1f774880325df752bb8f7299669b4805cf65a54d6e8342b7ccd"
+      "file": "Moisten-2.7.14-native-macOS.dmg",
+      "size": 67988541,
+      "sha256": "b34d63e274ff79e0108203ac30a33c2bbac289a639f66e40c6109191ad433a9d"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.12-native-macOS.zip",
-      "size": 60296254,
-      "sha256": "5c9e9cee637f0979c8d3c8d4257030740f538c5312a03b3e2579015d8324a801"
+      "file": "Moisten-2.7.14-native-macOS.zip",
+      "size": 60309915,
+      "sha256": "d9276593fe6d836d798218c6e7f32e2ceaa2720caf6846cc032b2e3c1d468411"
     }
   ],
-  "notes": "- 修复 macOS 和 Windows 定时查询学时时可能反复读取旧页面的问题。网络计数模式会在任务正常结束时再同步一次。平台统计仍可能有延迟，内部计数模式保留本次估算值。\n- 学时读取失败时保留原有读数，修复窄屏下两个学时栏目可能误用同一数值的问题。\n- 课程进入 401、403 或登录页时停止反复刷新播放器。专题班遇到 401 时会从课程入口重试一次，仍受限则提示并跳过，不计为完成。"
+  "notes": "- 修复 Windows 在部分非中文系统环境中可能因输出采集日志而中断的问题。\n- macOS 和 Windows 修复多个专题班报名后部分课程漏采的问题。课表暂未就绪时自动重试，手动链接模式会先采集其他班，再回头补采。重试后仍有班级未采集成功时，手动任务会提示未完成。\n- 修复并发采集时多个专题班抢用同一标签页的问题，后台补采的课程不再重复计入总数。\n- macOS 的密码框新增显示和隐藏按钮，仅可查看本次输入的密码。窗口失去焦点时自动隐藏。\n- macOS 调整学习专用浏览器的媒体键设置，减少课程播放占用系统「正在播放」控件的情况。"
 }
