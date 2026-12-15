@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.15",
+  "tag": "v2.7.16",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.15-Windows.zip",
-      "size": 99925206,
-      "sha256": "729ba61011c49f0e5ee0ca73c2913da1930ae8dc509cb190af0552cd50407d9d"
+      "file": "Moisten-2.7.16-Windows.zip",
+      "size": 103499675,
+      "sha256": "ccc7a43e252c411bbe8e0069e6c2db9a24823e41224295e420c7c9ae3fb760f3"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.15-native-macOS.dmg",
-      "size": 67988620,
-      "sha256": "2e066fe0ff64685b360b7d73c9226049eeb5ffdac3ee7a7e52c920e74f42135a"
+      "file": "Moisten-2.7.16-native-macOS.dmg",
+      "size": 67988656,
+      "sha256": "770112191a88c945e6d0ef393e33dc648b56749f7d0443b67fcdffc0e515ddd2"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.15-native-macOS.zip",
-      "size": 60309551,
-      "sha256": "0145b0c62a164545765f678ab8aade56ddd7e1d5ec21fee823ab9f380b06f665"
+      "file": "Moisten-2.7.16-native-macOS.zip",
+      "size": 60309454,
+      "sha256": "ffacf805b61866ecd14ca4490871818d9b10d70338237531da76470a9545ca26"
     }
   ],
-  "notes": "- 修复 Windows 启动后任务栏可能不显示应用图标的问题。主窗口使用多尺寸图标，适配不同的显示缩放比例。"
+  "notes": "- 继续修复 Windows 标题栏显示书页、任务栏却显示系统默认图标的问题。每次启动都会为任务栏分组指定书页图标，同时设置窗口类的备用图标。"
 }
