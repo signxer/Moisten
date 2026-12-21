@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.19",
+  "tag": "v2.7.20",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.19-Windows.zip",
-      "size": 103504574,
-      "sha256": "74dd0748541a2897ed1f538a029d247a416becb5b394b014c1fc29d2bed07ec1"
+      "file": "Moisten-2.7.20-Windows.zip",
+      "size": 103504099,
+      "sha256": "74c56400ca9e1dae5d7c3c576afe773b7aed9f9b0c90a3cfa8b8a27a23506759"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.19-native-macOS.dmg",
-      "size": 67991704,
-      "sha256": "583dc557e4772e3c74553ece3000cb91c88326e6d33f768974b59f215ca9eea1"
+      "file": "Moisten-2.7.20-native-macOS.dmg",
+      "size": 67992208,
+      "sha256": "02c427042765a9e318ba1055c0a120fcd80e080eb8381b0778591acfb176a44f"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.19-native-macOS.zip",
-      "size": 60311516,
-      "sha256": "8496b2ba050fc7590dd642a0f6ac8a0422438648f8bf208170c7a2524c41b241"
+      "file": "Moisten-2.7.20-native-macOS.zip",
+      "size": 60312782,
+      "sha256": "6a942cb87e08cf91084edbd9dbb965f9699280af54720da55909dd0ee51923ad"
     }
   ],
-  "notes": "- 修复 macOS 和 Windows 手动学习多课时培训班时，首批课时播放结束后，其他课时进度暂缺导致下一节打不开的问题。切换课时时会重新加载详情页，只核对目标课时。\n- 目录读取或课时打开遇到临时错误时，分别等待 2 秒、4 秒后重试。日志显示重试次数，已完成的课时会跳过播放。"
+  "notes": "- 修复 macOS 和 Windows 手动学习时把已完成课时误报为「进度尚未加载」的问题。目录中用完成图标代替百分比的课时会自动跳过，进度仍为空白的课时会继续重试。"
 }
