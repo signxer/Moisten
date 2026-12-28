@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.20",
+  "tag": "v2.7.21",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.20-Windows.zip",
-      "size": 103504099,
-      "sha256": "74c56400ca9e1dae5d7c3c576afe773b7aed9f9b0c90a3cfa8b8a27a23506759"
+      "file": "Moisten-2.7.21-Windows.zip",
+      "size": 103634801,
+      "sha256": "f503341e88e928b6ed5435a6ea6e2ddc1cb7bae5b473cd62ef8c5d9b7f68bdbd"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.20-native-macOS.dmg",
-      "size": 67992208,
-      "sha256": "02c427042765a9e318ba1055c0a120fcd80e080eb8381b0778591acfb176a44f"
+      "file": "Moisten-2.7.21-native-macOS.dmg",
+      "size": 68128359,
+      "sha256": "ebae96b6f56fe7002995e4c6e22d7afe9aa497a737e7f459e3397be352a93c91"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.20-native-macOS.zip",
-      "size": 60312782,
-      "sha256": "6a942cb87e08cf91084edbd9dbb965f9699280af54720da55909dd0ee51923ad"
+      "file": "Moisten-2.7.21-native-macOS.zip",
+      "size": 60444198,
+      "sha256": "ca9cbcc4171419c4824bd7a51fd120b918df29a7f10f0509b0a98744e616720c"
     }
   ],
-  "notes": "- 修复 macOS 和 Windows 手动学习时把已完成课时误报为「进度尚未加载」的问题。目录中用完成图标代替百分比的课时会自动跳过，进度仍为空白的课时会继续重试。"
+  "notes": "- 修复 macOS 安装包可能因找不到根证书而无法连接 DeepSeek 的问题。Windows 在系统证书库基础上补充公共根证书。\n- 「测试连接」和实际请求均保留证书和域名校验。证书验证失败时显示中文提示，停止重复请求。"
 }
