@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.21",
+  "tag": "v2.7.22",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.21-Windows.zip",
-      "size": 103634801,
-      "sha256": "f503341e88e928b6ed5435a6ea6e2ddc1cb7bae5b473cd62ef8c5d9b7f68bdbd"
+      "file": "Moisten-2.7.22-Windows.zip",
+      "size": 103634602,
+      "sha256": "f19e0c0c6f51965e0aaff641991401911f790c573f18facda3332011622521b8"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.21-native-macOS.dmg",
-      "size": 68128359,
-      "sha256": "ebae96b6f56fe7002995e4c6e22d7afe9aa497a737e7f459e3397be352a93c91"
+      "file": "Moisten-2.7.22-native-macOS.dmg",
+      "size": 68129411,
+      "sha256": "2a4601b63a286f90ba178743b434c3c7a40377fd747ed6d9722bc932e72a5656"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.21-native-macOS.zip",
-      "size": 60444198,
-      "sha256": "ca9cbcc4171419c4824bd7a51fd120b918df29a7f10f0509b0a98744e616720c"
+      "file": "Moisten-2.7.22-native-macOS.zip",
+      "size": 60444535,
+      "sha256": "185c1e034ea10240e641fa23925bd92217598b2ec6c73456e4747e91d01ff75b"
     }
   ],
-  "notes": "- 修复 macOS 安装包可能因找不到根证书而无法连接 DeepSeek 的问题。Windows 在系统证书库基础上补充公共根证书。\n- 「测试连接」和实际请求均保留证书和域名校验。证书验证失败时显示中文提示，停止重复请求。"
+  "notes": "- 修复 macOS 和 Windows 在缺少通过标记时把满分误报为未通过的问题。程序会核对得分、及格线和满分，结果不明确或与平台标记冲突时单独统计为「待确认」，不弹出重考提示。\n- 去掉「开始考试」前多余的换行，让时间、日志级别和正文显示在同一行。"
 }
