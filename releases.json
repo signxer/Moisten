@@ -1,24 +1,24 @@
 {
-  "tag": "v2.7.22",
+  "tag": "v2.7.24",
   "assets": [
     {
       "name": "Windows-zip",
-      "file": "Moisten-2.7.22-Windows.zip",
-      "size": 103634602,
-      "sha256": "f19e0c0c6f51965e0aaff641991401911f790c573f18facda3332011622521b8"
+      "file": "Moisten-2.7.24-Windows.zip",
+      "size": 103638622,
+      "sha256": "d3a733ff0f68b96c0b5b4878d4441dcc2bb79073e1ea717bfe09e81f2a6bd151"
     },
     {
       "name": "native-macOS-dmg",
-      "file": "Moisten-2.7.22-native-macOS.dmg",
-      "size": 68129411,
-      "sha256": "2a4601b63a286f90ba178743b434c3c7a40377fd747ed6d9722bc932e72a5656"
+      "file": "Moisten-2.7.24-native-macOS.dmg",
+      "size": 68141367,
+      "sha256": "ec7e9699edd4272b6942aea518a32daa04191e7633445e860cecdd2ae02b2c1d"
     },
     {
       "name": "native-macOS-zip",
-      "file": "Moisten-2.7.22-native-macOS.zip",
-      "size": 60444535,
-      "sha256": "185c1e034ea10240e641fa23925bd92217598b2ec6c73456e4747e91d01ff75b"
+      "file": "Moisten-2.7.24-native-macOS.zip",
+      "size": 60458392,
+      "sha256": "70d9a501235eefb2cf0fbae9e73ef0e7c34d6494a77e9b8939811f5fa4b2f034"
     }
   ],
-  "notes": "- 修复 macOS 和 Windows 在缺少通过标记时把满分误报为未通过的问题。程序会核对得分、及格线和满分，结果不明确或与平台标记冲突时单独统计为「待确认」，不弹出重考提示。\n- 去掉「开始考试」前多余的换行，让时间、日志级别和正文显示在同一行。"
+  "notes": "- macOS 和 Windows 支持粘贴建行学习短链接，无需登录即可自动展开为完整地址并识别类型。支持多行混合粘贴，展开失败时保留原链接，开始学习时重试。\n- 展开期间显示加载动画，暂时禁用保存、开始学习和启动快捷键。仍可编辑或删除链接，较早的解析结果不会覆盖新输入。"
 }
